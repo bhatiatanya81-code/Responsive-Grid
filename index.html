@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Grid</title>
+
+  <!-- Google Fonts: Noto Serif JP (display), Poppins (UI) -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header" role="banner">
+      <div class="logo">
+        <span class="logo-icon">🍵</span>
+        <span class="logo-text">Tanya Bhatia
+          MCA(AI/ML)
+        </span>
+      </div>
+    </header>
+
+    <nav class="menu" role="navigation" aria-label="Main menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Kohi Menu</a>
+      <a href="#visit">Visit</a>
+    </nav>
+
+    <section class="hero" id="home" role="region" aria-label="Hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-text">
+        <h1>Slow Sips. Zen Moments.</h1>
+        <p>Japanese roast · Sakura ambience · Tokyo-inspired brews</p>
+        <a class="cta" href="#menu">Explore Menu</a>
+      </div>
+    </section>
+
+    <main class="main" id="about" role="main">
+      <h2>伝統 × コーヒー</h2>
+      <p>Inspired by Japanese kissaten culture, we brew with precision and quiet warmth.  
+      Expect minimal design, soft lantern lighting, and coffee crafted in a meditative flow.</p>
+
+      <p>Our beans are sourced from small-batch roasters in Japan and East Asia, focusing on clarity, aroma, and balance.</p>
+
+      <p class="signature">— Kōhī House Baristas</p>
+    </main>
+
+    <aside class="image" aria-hidden="true"></aside>
+
+    <section class="banner" id="menu" role="region" aria-label="Special offer">
+      <div class="banner-content">
+        <h3>Seasonal Special: Sakura Latte (桜ラテ)</h3>
+        <button class="btn-get">Order Now</button>
+      </div>
+    </section>
+
+    <aside class="extra" id="visit" role="complementary">
+      <h3>Why Visit?</h3>
+      <ul>
+        <li>Authentic kissaten-style brews</li>
+        <li>Matcha pastries & mochi desserts</li>
+        <li>Calm, lantern-lit study corners</li>
+      </ul>
+      <p class="hours"><strong>Open:</strong> 9AM – 10PM</p>
+    </aside>
+  </div>
+</body>
+</html>
